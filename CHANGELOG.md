@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.1 - 2026-11-03
+## 0.4.2 - 2026-12-07
 
 - Updated verified upstream dependency pins.
 
@@ -8,6 +8,10 @@
 
 - create-fui-as-app and create-fui-rs-app print their usage and exit successfully for --help and -h, instead of reporting an unknown option.
 - Release web builds are optimized for size: web and universal projects build Rust at opt-level "z", and every route and Worker module then goes through Binaryen's wasm-opt -Oz, which strips its function names and toolchain sections.
+
+## 0.4.1 - 2026-11-03
+
+- Updated verified upstream dependency pins.
 
 ## 0.2.14 - 2026-10-30
 
